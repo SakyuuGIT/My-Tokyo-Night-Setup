@@ -125,7 +125,7 @@ The configuration contains my personal setup for:
 
 - `I` → BSP
 - `II` → Grid
-- `III` → UltrawideVerticalStack
+- `III` → HorizontalStack
 
 **Monitor 2**
 

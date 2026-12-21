@@ -16,6 +16,9 @@ A collection of the Tokyo Night themes and configurations I personally use on my
 | 🐚 [Nilesoft Shell](./Nilesoft%20Shell) | Tokyo Night configuration for Nilesoft Shell | [Nilesoft Shell](https://www.nilesoft.org/) |
 | 💻 [PowerShell](./Powershell) | Tokyo Night configuration for Windows Terminal | [Windows Terminal](https://aka.ms/terminal) |
 | 🧑‍💻 [VS Code](./VS-code) | Tokyo Night theme installation instructions | [Visual Studio Code](https://code.visualstudio.com/) |
+| 🪟 [Komorebi](./Komorebi) | Tiling window manager configuration | [Komorebi](https://github.com/LGUG2Z/komorebi) |
+| 📟 [YASB](./YASB) | Tokyo Night status bar | [YASB](https://github.com/amnweb/yasb) |
+| 🖼️ [Wallpaper](./Wallpaper) | Wallpapers | |
 
 ## 🎥 OBS Studio
 

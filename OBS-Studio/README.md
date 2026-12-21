@@ -31,7 +31,7 @@ Once the files are installed:
 
 1. Open OBS Studio.
 2. Go to **Settings → Appearance**.
-3. Select **Yami Default** as the theme.
+3. Select **Yami** as the theme.
 4. Select **Tokyo Night** as the theme variant.
 5. Click **Apply** or **OK**.
 
