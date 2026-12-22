@@ -6,11 +6,11 @@ This folder contains my Tokyo Night configurations for Windhawk mods.
 
 1. Open **Windhawk**.
 2. Open the Windhawk mod you want to customize.
-3. Open the **Advanced** settings.
-4. Go to the **Text** mode.
+3. Open its **Settings** tab.
+4. Switch to **Textual mode**.
 5. Open the corresponding file from the [`Plugins`](./Plugins) folder.
 6. Copy all of its contents.
-7. Paste the contents into the **Text** mode of the Windhawk mod.
+7. Paste the contents into the **Textual mode** editor of the Windhawk mod.
 8. Apply the changes.
 
 Each configuration file in the `Plugins` folder corresponds to a specific Windhawk mod.

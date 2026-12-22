@@ -25,12 +25,11 @@ For more information and alternative installation methods, refer to the official
 
 ### 2. Install the configuration
 
-1. Open your Komorebi configuration folder.
-2. Back up your existing configuration files.
-3. Copy the configuration files from this folder into the appropriate Komorebi configuration directories.
-4. Replace the existing files if prompted.
-5. Make sure your `whkdrc` configuration is placed in the appropriate `.config` directory.
-6. Start Komorebi with whkd using the command below.
+1. Back up your existing `%USERPROFILE%\komorebi.json`.
+2. Copy `komorebi.json` from this folder to `%USERPROFILE%\komorebi.json`.
+3. Download the application rules it points to: `komorebic fetch-app-specific-configuration`.
+4. `whkdrc` is not included in this repository. Put your own in `%USERPROFILE%\.config\whkdrc`, or take the one from [My Digital Parasite Setup](https://github.com/SakyuuGIT/My-Digital-Parasite-Setup/blob/main/Komorebi/whkdrc).
+5. Start Komorebi with whkd using the command below.
 
 > **Important:** Make a backup of your existing Komorebi and whkd configuration files before replacing them.
 
@@ -117,7 +116,6 @@ The configuration contains my personal setup for:
 - Window hiding behaviour
 - Cross-monitor window movement
 - Applications excluded from Komorebi
-- whkd keyboard shortcuts
 
 ### Workspaces
 
